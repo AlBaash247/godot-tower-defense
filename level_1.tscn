@@ -1,0 +1,28 @@
+[gd_scene load_steps=8 format=3 uid="uid://b0s1n8b1yi122"]
+
+[ext_resource type="PackedScene" uid="uid://dr41mxl7f0fq4" path="res://enemy_jillo.tscn" id="1_3hls8"]
+[ext_resource type="Script" uid="uid://bxbcfp02gogd3" path="res://level_1.gd" id="1_5hph3"]
+[ext_resource type="PackedScene" uid="uid://d06tqn4qmhgy4" path="res://tower.tscn" id="2_hbghi"]
+[ext_resource type="PackedScene" uid="uid://dveywesql0a5j" path="res://enemy_spawn.tscn" id="3_hn12h"]
+[ext_resource type="PackedScene" uid="uid://cbdnadh2fvq8f" path="res://enemy_evil_star_fish.tscn" id="4_ihfcg"]
+[ext_resource type="PackedScene" uid="uid://c0re2lujour1n" path="res://hud.tscn" id="5_rka8t"]
+[ext_resource type="PackedScene" uid="uid://bso3cdm803a8" path="res://enemies_passed_area.tscn" id="7_j7kpp"]
+
+[node name="Level_1" type="Node2D" node_paths=PackedStringArray("HUD")]
+script = ExtResource("1_5hph3")
+HUD = NodePath("HUD")
+
+[node name="Tower" parent="." instance=ExtResource("2_hbghi")]
+position = Vector2(168, 273)
+scale = Vector2(0.27295285, 0.27295285)
+
+[node name="EnemySpawn" parent="." instance=ExtResource("3_hn12h")]
+position = Vector2(1374, 179)
+ENEMY_LIST = Array[PackedScene]([ExtResource("1_3hls8"), ExtResource("4_ihfcg")])
+
+[node name="HUD" parent="." instance=ExtResource("5_rka8t")]
+
+[node name="EnemiesPassedArea" parent="." node_paths=PackedStringArray("level", "HUD") instance=ExtResource("7_j7kpp")]
+position = Vector2(-171, 0)
+level = NodePath("..")
+HUD = NodePath("../HUD")
