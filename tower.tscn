@@ -1,0 +1,32 @@
+[gd_scene load_steps=4 format=3 uid="uid://d06tqn4qmhgy4"]
+
+[ext_resource type="Texture2D" uid="uid://dpksv1f0807j0" path="res://assets/tower.png" id="1_vedim"]
+[ext_resource type="Script" uid="uid://bmjths23eoob" path="res://tower.gd" id="2_jbe1c"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vedim"]
+size = Vector2(1068, 911)
+
+[node name="Tower" type="Sprite2D"]
+texture = ExtResource("1_vedim")
+script = ExtResource("2_jbe1c")
+
+[node name="FireRateTimer" type="Timer" parent="."]
+unique_name_in_owner = true
+wait_time = 0.35
+
+[node name="HealthBar" type="ProgressBar" parent="."]
+unique_name_in_owner = true
+offset_left = -450.0
+offset_top = 423.0
+offset_right = 463.9259
+offset_bottom = 485.0
+theme_override_font_sizes/font_size = 32
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(0, 44.5)
+shape = SubResource("RectangleShape2D_vedim")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
