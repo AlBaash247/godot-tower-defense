@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://bso3cdm803a8"]
+
+[ext_resource type="Script" uid="uid://tsawcait3b0g" path="res://enemies_passed_area.gd" id="1_lkuew"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5hph3"]
+size = Vector2(218, 677)
+
+[node name="EnemiesPassedArea" type="Area2D"]
+collision_layer = 8
+collision_mask = 4
+script = ExtResource("1_lkuew")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-99, 321.5)
+shape = SubResource("RectangleShape2D_5hph3")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
