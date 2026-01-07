@@ -14,4 +14,4 @@ func update_enemies_passed_count(count:int) -> void:
 	enemies_passed_limit += count
 	if enemies_passed_limit <=0:
 		# end game
-		get_tree().quit()
+		HUD.toggle_game_over_label_visibility(true)

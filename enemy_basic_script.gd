@@ -1,5 +1,7 @@
 extends CharacterBody2D
 
+signal SIGNAL_ENEMY_KILLED
+
 @export var speed:float = 200
 @export var health:float = 100
 
@@ -21,6 +23,6 @@ func take_damage(damage : int):
 	health_bar.value = health
 	
 	if health <= 0:
-		print("enemy killed, emiting signal!")
-		GlobalScript.emit(GlobalScript.MY_SIGNALS_KEYS.SIGNAL_KILL_COUNT)
+		print("SIGNAL_ENEMY_KILLED emit")
+		SIGNAL_ENEMY_KILLED.emit()
 		queue_free()
