@@ -1,12 +1,14 @@
 extends Sprite2D
 
 @export var health := 1000
+@export var fire_rate_per_second := 1.0
 
 const TOWER_BEAM_SCENE = preload("uid://chj3h3denjfjy")
 @onready var fire_rate_timer: Timer = %FireRateTimer
 @onready var health_bar: ProgressBar = %HealthBar
 
 func _ready() -> void:
+	fire_rate_timer.wait_time = fire_rate_per_second
 	fire_rate_timer.timeout.connect(_on_timer_timeout)
 	fire_rate_timer.start()
 	health_bar.max_value = health

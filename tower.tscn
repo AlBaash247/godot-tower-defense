@@ -9,10 +9,10 @@ size = Vector2(1068, 911)
 [node name="Tower" type="Sprite2D"]
 texture = ExtResource("1_vedim")
 script = ExtResource("2_jbe1c")
+health = 10000
 
 [node name="FireRateTimer" type="Timer" parent="."]
 unique_name_in_owner = true
-wait_time = 0.35
 
 [node name="HealthBar" type="ProgressBar" parent="."]
 unique_name_in_owner = true
