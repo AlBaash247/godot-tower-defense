@@ -15,3 +15,9 @@ func update_enemies_passed_count(count:int) -> void:
 	if enemies_passed_limit <=0:
 		# end game
 		HUD.toggle_game_over_label_visibility(true)
+		
+		# brodcast call to all child nodes calling a function "on_game_over"
+		# so once this propagate_call("on_game_over") is called, 
+		# each child node with this function will call its own "on_game_over" function
+		propagate_call("on_game_over")
+	

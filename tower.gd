@@ -2,6 +2,7 @@ extends Sprite2D
 
 @export var health := 1000
 @export var fire_rate_per_second := 1.0
+@export var tower_beams_container_path : NodePath
 
 const TOWER_BEAM_SCENE = preload("uid://chj3h3denjfjy")
 @onready var fire_rate_timer: Timer = %FireRateTimer
@@ -13,17 +14,20 @@ func _ready() -> void:
 	fire_rate_timer.start()
 	health_bar.max_value = health
 	health_bar.value = health
+	
 
 	
 func _on_timer_timeout() -> void:
 
 	var tower_beam_obj := TOWER_BEAM_SCENE.instantiate()
-	const offset_postion := Vector2(685.0, -320)
+	const offset_postion := Vector2(10,-10)
 	
-	add_child(tower_beam_obj)
+	var tower_beams_container := get_node(tower_beams_container_path)
+	tower_beams_container.add_child(tower_beam_obj)
 	
 	if tower_beam_obj:
-		tower_beam_obj.position += offset_postion
+		pass
+		tower_beam_obj.global_position =  global_position + offset_postion
 	
 
 
@@ -33,3 +37,7 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 	
 	if health <= 0:
 		get_tree().quit()
+
+
+func on_game_over():
+	queue_free()

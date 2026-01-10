@@ -26,3 +26,7 @@ func take_damage(damage : int):
 		print("SIGNAL_ENEMY_KILLED emit")
 		SIGNAL_ENEMY_KILLED.emit()
 		queue_free()
+
+
+func on_game_over():
+	queue_free()

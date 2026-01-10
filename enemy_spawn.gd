@@ -23,3 +23,6 @@ func spawn_enemy() -> void:
 func on_enemy_killed () -> void:
 	print("SIGNAL_ENEMY_KILLED_COUNT_UPDATE emit")
 	SIGNAL_ENEMY_KILLED_COUNT_UPDATE.emit()
+
+func on_game_over():
+	queue_free()

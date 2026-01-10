@@ -13,19 +13,20 @@ script = ExtResource("1_5hph3")
 HUD = NodePath("HUD")
 
 [node name="Tower" parent="." instance=ExtResource("2_hbghi")]
-position = Vector2(168, 273)
+position = Vector2(168, 489)
 scale = Vector2(0.27295285, 0.27295285)
 fire_rate_per_second = 0.5
+tower_beams_container_path = NodePath("..")
 
 [node name="EnemySpawn" parent="." instance=ExtResource("3_hn12h")]
 position = Vector2(1374, 179)
 ENEMY_LIST = Array[PackedScene]([ExtResource("1_3hls8"), ExtResource("4_ihfcg")])
 
-[node name="EnemySpawn3" parent="." instance=ExtResource("3_hn12h")]
+[node name="EnemySpawn2" parent="." instance=ExtResource("3_hn12h")]
 position = Vector2(1374, 179)
 ENEMY_LIST = Array[PackedScene]([ExtResource("1_3hls8"), ExtResource("4_ihfcg")])
 
-[node name="EnemySpawn2" parent="." instance=ExtResource("3_hn12h")]
+[node name="EnemySpawn3" parent="." instance=ExtResource("3_hn12h")]
 position = Vector2(1374, 179)
 ENEMY_LIST = Array[PackedScene]([ExtResource("1_3hls8"), ExtResource("4_ihfcg")])
 
@@ -37,5 +38,5 @@ level = NodePath("..")
 HUD = NodePath("../HUD")
 
 [connection signal="SIGNAL_ENEMY_KILLED_COUNT_UPDATE" from="EnemySpawn" to="HUD" method="_on_enemy_spawn_signal_enemy_killed_count_update"]
-[connection signal="SIGNAL_ENEMY_KILLED_COUNT_UPDATE" from="EnemySpawn3" to="HUD" method="_on_enemy_spawn_signal_enemy_killed_count_update"]
 [connection signal="SIGNAL_ENEMY_KILLED_COUNT_UPDATE" from="EnemySpawn2" to="HUD" method="_on_enemy_spawn_signal_enemy_killed_count_update"]
+[connection signal="SIGNAL_ENEMY_KILLED_COUNT_UPDATE" from="EnemySpawn3" to="HUD" method="_on_enemy_spawn_signal_enemy_killed_count_update"]
