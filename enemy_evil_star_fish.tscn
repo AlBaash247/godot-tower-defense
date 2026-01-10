@@ -1,6 +1,6 @@
 [gd_scene load_steps=4 format=3 uid="uid://cbdnadh2fvq8f"]
 
-[ext_resource type="Script" uid="uid://dpnidtvt53tak" path="res://enemy_basic_script.gd" id="1_ly7em"]
+[ext_resource type="Script" uid="uid://dpnidtvt53tak" path="res://scripts/enemy_basic_script.gd" id="1_ly7em"]
 [ext_resource type="Texture2D" uid="uid://dlgxqpps6mbse" path="res://assets/enemy_evil_star_fish.png" id="2_j7djj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_u81eo"]

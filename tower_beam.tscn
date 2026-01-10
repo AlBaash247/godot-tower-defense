@@ -1,7 +1,7 @@
 [gd_scene load_steps=4 format=3 uid="uid://chj3h3denjfjy"]
 
 [ext_resource type="Texture2D" uid="uid://bv5btgey6uy4x" path="res://assets/tower_beam.png" id="1_3ybt0"]
-[ext_resource type="Script" uid="uid://0aexarduj58" path="res://tower_beam.gd" id="2_7kqx7"]
+[ext_resource type="Script" uid="uid://0aexarduj58" path="res://scripts/tower_beam.gd" id="2_7kqx7"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7kqx7"]
 size = Vector2(344, 38)

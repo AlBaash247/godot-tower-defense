@@ -1,7 +1,7 @@
 [gd_scene load_steps=8 format=3 uid="uid://b0s1n8b1yi122"]
 
 [ext_resource type="PackedScene" uid="uid://dr41mxl7f0fq4" path="res://enemy_jillo.tscn" id="1_3hls8"]
-[ext_resource type="Script" uid="uid://bxbcfp02gogd3" path="res://level_1.gd" id="1_5hph3"]
+[ext_resource type="Script" uid="uid://bxbcfp02gogd3" path="res://scripts/level_1.gd" id="1_5hph3"]
 [ext_resource type="PackedScene" uid="uid://d06tqn4qmhgy4" path="res://tower.tscn" id="2_hbghi"]
 [ext_resource type="PackedScene" uid="uid://dveywesql0a5j" path="res://enemy_spawn.tscn" id="3_hn12h"]
 [ext_resource type="PackedScene" uid="uid://cbdnadh2fvq8f" path="res://enemy_evil_star_fish.tscn" id="4_ihfcg"]

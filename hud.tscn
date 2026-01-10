@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://c0re2lujour1n"]
 
-[ext_resource type="Script" uid="uid://dpudj25blp52w" path="res://hud.gd" id="1_37p78"]
+[ext_resource type="Script" uid="uid://dpudj25blp52w" path="res://scripts/hud.gd" id="1_37p78"]
 
 [node name="HUD" type="Control"]
 layout_mode = 3

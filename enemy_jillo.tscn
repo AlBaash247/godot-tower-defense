@@ -1,7 +1,7 @@
 [gd_scene load_steps=4 format=3 uid="uid://dr41mxl7f0fq4"]
 
 [ext_resource type="Texture2D" uid="uid://jmnrpxt6yge" path="res://assets/enemy_jillo.png" id="1_0ks3r"]
-[ext_resource type="Script" uid="uid://dpnidtvt53tak" path="res://enemy_basic_script.gd" id="2_u81eo"]
+[ext_resource type="Script" uid="uid://dpnidtvt53tak" path="res://scripts/enemy_basic_script.gd" id="2_u81eo"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_u81eo"]
 size = Vector2(935, 899)

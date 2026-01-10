@@ -1,6 +1,6 @@
 [gd_scene load_steps=3 format=3 uid="uid://bso3cdm803a8"]
 
-[ext_resource type="Script" uid="uid://tsawcait3b0g" path="res://enemies_passed_area.gd" id="1_lkuew"]
+[ext_resource type="Script" uid="uid://tsawcait3b0g" path="res://scripts/enemies_passed_area.gd" id="1_lkuew"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5hph3"]
 size = Vector2(218, 677)
