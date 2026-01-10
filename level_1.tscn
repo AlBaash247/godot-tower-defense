@@ -13,7 +13,7 @@ script = ExtResource("1_5hph3")
 HUD = NodePath("HUD")
 
 [node name="Tower" parent="." instance=ExtResource("2_hbghi")]
-position = Vector2(168, 489)
+position = Vector2(168, 268)
 scale = Vector2(0.27295285, 0.27295285)
 fire_rate_per_second = 0.5
 tower_beams_container_path = NodePath("..")

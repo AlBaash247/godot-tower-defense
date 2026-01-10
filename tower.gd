@@ -2,6 +2,8 @@ extends Sprite2D
 
 @export var health := 1000
 @export var fire_rate_per_second := 1.0
+
+# select level root node
 @export var tower_beams_container_path : NodePath
 
 const TOWER_BEAM_SCENE = preload("uid://chj3h3denjfjy")
@@ -20,14 +22,15 @@ func _ready() -> void:
 func _on_timer_timeout() -> void:
 
 	var tower_beam_obj := TOWER_BEAM_SCENE.instantiate()
-	const offset_postion := Vector2(10,-10)
+	const offset_postion := Vector2(200.0, -90)
+	const offset_scale := Vector2(0.35, 0.35)
 	
 	var tower_beams_container := get_node(tower_beams_container_path)
 	tower_beams_container.add_child(tower_beam_obj)
 	
 	if tower_beam_obj:
-		pass
 		tower_beam_obj.global_position =  global_position + offset_postion
+		tower_beam_obj.scale = offset_scale
 	
 
 
